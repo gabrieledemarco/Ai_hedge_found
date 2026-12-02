@@ -2,8 +2,8 @@
   "strategy": "momentum",
   "metadata": {
     "initial_capital": 3000.0,
-    "current_cash": 50.37,
-    "price_source": "investing.com(20/20)"
+    "current_cash": 989.42,
+    "price_source": "investing.com(15/20)"
   },
   "current_positions": {
     "AAPL": {
@@ -21,18 +21,6 @@
     "TSLA": {
       "shares": 1,
       "avg_price": 332.6003
-    },
-    "ULVR.L": {
-      "shares": 5,
-      "avg_price": 58.968
-    },
-    "BP.L": {
-      "shares": 50,
-      "avg_price": 6.4537
-    },
-    "GSK.L": {
-      "shares": 14,
-      "avg_price": 22.7272
     },
     "ENI.MI": {
       "shares": 13,
@@ -25998,6 +25986,83 @@
       },
       "transactions": [],
       "reasoning": "AAPL: HOLD (deviation 0.0019 < 0.05)\nMSFT: HOLD (deviation 0.0000 < 0.05)\nGOOGL: HOLD (deviation 0.0000 < 0.05)\nAMZN: HOLD (deviation 0.0000 < 0.05)\nTSLA: HOLD (deviation 0.0146 < 0.05)\nJPM: HOLD (deviation 0.0000 < 0.05)\nNVDA: HOLD (deviation 0.0000 < 0.05)\nJNJ: HOLD (deviation 0.0000 < 0.05)\nV: HOLD (deviation 0.0188 < 0.05)\nKO: HOLD (deviation 0.0063 < 0.05)\nULVR.L: HOLD (deviation 0.0102 < 0.05)\nHSBA.L: HOLD (deviation 0.0000 < 0.05)\nBP.L: HOLD (deviation 0.0014 < 0.05)\nGSK.L: HOLD (deviation 0.0017 < 0.05)\nRIO.L: HOLD (deviation 0.0000 < 0.05)\nENI.MI: HOLD (deviation 0.0041 < 0.05)\nISP.MI: HOLD (deviation 0.0000 < 0.05)\nENEL.MI: HOLD (deviation 0.0011 < 0.05)\nLDO.MI: HOLD (deviation 0.0371 < 0.05)\nMONC.MI: HOLD (deviation 0.0000 < 0.05)"
+    },
+    {
+      "timestamp": "2026-12-02T02:14:56.891445+00:00",
+      "session": "sera",
+      "total_value_eur": 2442.06,
+      "current_cash": 989.42,
+      "positions": {
+        "AAPL": {
+          "shares": 1,
+          "avg_price": 258.7385
+        },
+        "V": {
+          "shares": 1,
+          "avg_price": 288.7884
+        },
+        "KO": {
+          "shares": 4,
+          "avg_price": 80.8036
+        },
+        "TSLA": {
+          "shares": 1,
+          "avg_price": 332.6003
+        },
+        "ENI.MI": {
+          "shares": 13,
+          "avg_price": 24.485
+        },
+        "ENEL.MI": {
+          "shares": 34,
+          "avg_price": 9.658
+        },
+        "LDO.MI": {
+          "shares": 4,
+          "avg_price": 52.18
+        }
+      },
+      "prices_used": {
+        "AAPL": 351.19,
+        "MSFT": 475.46,
+        "GOOGL": 299.975,
+        "AMZN": 262.48,
+        "TSLA": 424.46,
+        "JPM": 324.11,
+        "NVDA": 156.67,
+        "JNJ": 265.81,
+        "V": 424.97,
+        "KO": 93.98,
+        "ULVR.L": 4975.5,
+        "HSBA.L": 1279.4,
+        "BP.L": 570.2,
+        "GSK.L": 1919.5,
+        "RIO.L": 5963.0
+      },
+      "transactions": [
+        {
+          "action": "SELL",
+          "ticker": "ULVR.L",
+          "shares": 5,
+          "price_eur": 58.2133,
+          "total_proceeds_eur": 291.07
+        },
+        {
+          "action": "SELL",
+          "ticker": "BP.L",
+          "shares": 50,
+          "price_eur": 6.6713,
+          "total_proceeds_eur": 333.57
+        },
+        {
+          "action": "SELL",
+          "ticker": "GSK.L",
+          "shares": 14,
+          "price_eur": 22.4581,
+          "total_proceeds_eur": 314.41
+        }
+      ],
+      "reasoning": "ATTENZIONE: prezzi non disponibili per ['ENEL.MI', 'ENI.MI', 'ISP.MI', 'LDO.MI', 'MONC.MI']. Trading sospeso per questi titoli.\nAAPL: HOLD (deviation 0.0019 < 0.05)\nMSFT: BUY skipped (1 share @ 438.09EUR > cash 50.37EUR)\nGOOGL: BUY skipped (1 share @ 276.40EUR > cash 50.37EUR)\nAMZN: BUY skipped (1 share @ 241.85EUR > cash 50.37EUR)\nTSLA: HOLD (deviation 0.0186 < 0.05)\nJPM: BUY skipped (1 share @ 298.64EUR > cash 50.37EUR)\nNVDA: BUY skipped (1 share @ 144.36EUR > cash 50.37EUR)\nJNJ: BUY skipped (1 share @ 244.92EUR > cash 50.37EUR)\nV: HOLD (deviation 0.0187 < 0.05)\nKO: HOLD (deviation 0.0050 < 0.05)\nULVR.L: SELL 5 @ 58.21EUR (deviation 0.0883, weight 0.000)\nHSBA.L: HOLD (deviation 0.0000 < 0.05)\nBP.L: SELL 50 @ 6.67EUR (deviation 0.1012, weight 0.000)\nGSK.L: SELL 14 @ 22.46EUR (deviation 0.0954, weight 0.000)\nRIO.L: HOLD (deviation 0.0000 < 0.05)\nENI.MI: SKIP (prezzo non disponibile)\nISP.MI: SKIP (prezzo non disponibile)\nENEL.MI: SKIP (prezzo non disponibile)\nLDO.MI: SKIP (prezzo non disponibile)\nMONC.MI: SKIP (prezzo non disponibile)"
     }
   ]
 }
