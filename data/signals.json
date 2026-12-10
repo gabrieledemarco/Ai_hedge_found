@@ -143,268 +143,148 @@
   },
   "fundamentals": {
     "AAPL": {
-      "pe_ratio": 38.350548,
-      "pb_ratio": 45.246986,
-      "roe": 1.42257,
-      "debt_to_equity": 84.286,
-      "market_cap": 5071586197504,
-      "revenue_growth": 0.117,
-      "f_score": 0.5126
+      "f_score": 0.5
     },
     "MSFT": {
-      "pe_ratio": 23.764091,
-      "pb_ratio": 7.1872582,
-      "roe": 0.34221,
-      "debt_to_equity": 28.465,
-      "market_cap": 3381294792704,
-      "revenue_growth": 0.188,
-      "f_score": 0.6041
+      "f_score": 0.5
     },
     "GOOGL": {
-      "pe_ratio": 14.787845,
-      "pb_ratio": 5.220926,
-      "roe": 0.44286,
-      "debt_to_equity": 22.187,
-      "market_cap": 3443325403136,
-      "revenue_growth": 0.247,
-      "f_score": 0.6824
+      "f_score": 0.5
     },
     "AMZN": {
-      "pe_ratio": 20.340492,
-      "pb_ratio": 4.5048184,
-      "roe": 0.27416,
-      "debt_to_equity": 49.681,
-      "market_cap": 2764703006720,
-      "revenue_growth": 0.121,
-      "f_score": 0.6017
+      "f_score": 0.5
     },
     "TSLA": {
-      "pe_ratio": 391.64447,
-      "pb_ratio": 15.604747,
-      "roe": 0.03844,
-      "debt_to_equity": 18.295,
-      "market_cap": 1393268228096,
-      "revenue_growth": -0.002,
-      "f_score": 0.2843
+      "f_score": 0.5
     },
     "JPM": {
-      "pe_ratio": 13.12039,
-      "pb_ratio": 2.339509,
-      "roe": 0.18013,
-      "debt_to_equity": null,
-      "market_cap": 821937766400,
-      "revenue_growth": 0.102,
-      "f_score": 0.8083
+      "f_score": 0.5
     },
     "NVDA": {
-      "pe_ratio": 14.178571,
-      "pb_ratio": 11.843246,
-      "roe": 1.17364,
-      "debt_to_equity": 14.306,
-      "market_cap": 3163498217472,
-      "revenue_growth": 1.032,
-      "f_score": 0.8541
+      "f_score": 0.5
     },
     "JNJ": {
-      "pe_ratio": 40.098633,
-      "pb_ratio": 7.80189,
-      "roe": 0.20018,
-      "debt_to_equity": 54.767,
-      "market_cap": 636131737600,
-      "revenue_growth": 0.059,
-      "f_score": 0.5271
+      "f_score": 0.5
     },
     "V": {
-      "pe_ratio": 35.564125,
-      "pb_ratio": 22.859602,
-      "roe": 0.63507,
-      "debt_to_equity": 63.568,
-      "market_cap": 817500258304,
-      "revenue_growth": 0.132,
-      "f_score": 0.5858
+      "f_score": 0.5
     },
     "KO": {
-      "pe_ratio": 27.992668,
-      "pb_ratio": 10.988258,
-      "roe": 0.40592998,
-      "debt_to_equity": 107.449,
-      "market_cap": 410638090240,
-      "revenue_growth": 0.074,
-      "f_score": 0.5187
+      "f_score": 0.5
     },
     "ULVR.L": {
-      "pe_ratio": 13.874316,
-      "pb_ratio": 8.049924,
-      "roe": 0.31869,
-      "debt_to_equity": 175.397,
-      "market_cap": 109348020224,
-      "revenue_growth": 0.005,
-      "f_score": 0.7485
+      "f_score": 0.5
     },
     "HSBA.L": {
-      "pe_ratio": 11.092036,
-      "pb_ratio": 1.6559765,
-      "roe": 0.14219,
-      "debt_to_equity": null,
-      "market_cap": 214006415360,
-      "revenue_growth": 0.06,
-      "f_score": 0.7662
+      "f_score": 0.5
     },
     "BP.L": {
-      "pe_ratio": 23.0,
-      "pb_ratio": 1.9268614,
-      "roe": 0.13424,
-      "debt_to_equity": 87.465,
-      "market_cap": 88862089216,
-      "revenue_growth": 0.414,
-      "f_score": 0.6666
+      "f_score": 0.5
     },
     "GSK.L": {
-      "pe_ratio": 18.49074,
-      "pb_ratio": 4.2689185,
-      "roe": 0.2827,
-      "debt_to_equity": 129.626,
-      "market_cap": 80498122752,
-      "revenue_growth": 0.04,
-      "f_score": 0.7672
+      "f_score": 0.5
     },
     "RIO.L": {
-      "pe_ratio": 11.282331,
-      "pb_ratio": 2.0604928,
-      "roe": 0.19312,
-      "debt_to_equity": 31.872,
-      "market_cap": 100745265152,
-      "revenue_growth": 0.155,
-      "f_score": 0.821
+      "f_score": 0.5
     },
     "ENI.MI": {
-      "pe_ratio": 16.886986,
-      "pb_ratio": 1.3056026,
-      "roe": 0.1314,
-      "debt_to_equity": 69.219,
-      "market_cap": 70020243456,
-      "revenue_growth": 0.267,
-      "f_score": 0.7375
+      "f_score": 0.5
     },
     "ISP.MI": {
-      "pe_ratio": 10.180702,
-      "pb_ratio": 1.4773421,
-      "roe": 0.14694001,
-      "debt_to_equity": null,
-      "market_cap": 100398678016,
-      "revenue_growth": 0.055,
-      "f_score": 0.7909
+      "f_score": 0.5
     },
     "ENEL.MI": {
-      "pe_ratio": 22.827272,
-      "pb_ratio": 4.401402,
-      "roe": 0.12385,
-      "debt_to_equity": 153.812,
-      "market_cap": 99643138048,
-      "revenue_growth": 0.276,
-      "f_score": 0.3247
+      "f_score": 0.5
     },
     "LDO.MI": {
-      "pe_ratio": 25.581818,
-      "pb_ratio": 3.2639332,
-      "roe": 0.13012,
-      "debt_to_equity": 39.85,
-      "market_cap": 32462155776,
-      "revenue_growth": 0.181,
-      "f_score": 0.7005
+      "f_score": 0.5
     },
     "MONC.MI": {
-      "pe_ratio": 16.239317,
-      "pb_ratio": 2.83265,
-      "roe": 0.18122,
-      "debt_to_equity": 33.88,
-      "market_cap": 10335609856,
-      "revenue_growth": 0.052,
-      "f_score": 0.8369
+      "f_score": 0.5
     }
   },
   "momentum": {
     "AAPL": {
-      "return_3m": 0.0505,
-      "return_1m": 0.0015
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "MSFT": {
-      "return_3m": -0.08,
-      "return_1m": -0.1448
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "GOOGL": {
-      "return_3m": -0.1727,
-      "return_1m": -0.0255
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "AMZN": {
-      "return_3m": -0.0049,
-      "return_1m": -0.0567
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "TSLA": {
-      "return_3m": -0.0363,
-      "return_1m": -0.0727
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "JPM": {
-      "return_3m": -0.1271,
-      "return_1m": -0.0955
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "NVDA": {
-      "return_3m": -0.3994,
-      "return_1m": -0.2238
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "JNJ": {
-      "return_3m": -0.0002,
-      "return_1m": -0.0543
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "V": {
-      "return_3m": 0.1844,
-      "return_1m": 0.0354
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "KO": {
-      "return_3m": 0.0936,
-      "return_1m": -0.0096
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "ULVR.L": {
-      "return_3m": 0.0812,
-      "return_1m": 0.033
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "HSBA.L": {
-      "return_3m": -0.1844,
-      "return_1m": -0.0754
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "BP.L": {
-      "return_3m": 0.0068,
-      "return_1m": 0.0143
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "GSK.L": {
-      "return_3m": 0.0769,
-      "return_1m": 0.0584
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "RIO.L": {
-      "return_3m": -0.1406,
-      "return_1m": -0.0299
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "ENI.MI": {
-      "return_3m": 0.0702,
-      "return_1m": 0.0081
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "ISP.MI": {
-      "return_3m": -0.1018,
-      "return_1m": -0.0435
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "ENEL.MI": {
-      "return_3m": 0.1489,
-      "return_1m": 0.0195
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "LDO.MI": {
-      "return_3m": 0.1423,
-      "return_1m": 0.1118
+      "return_3m": 0.0,
+      "return_1m": 0.0
     },
     "MONC.MI": {
-      "return_3m": -0.143,
-      "return_1m": -0.136
+      "return_3m": 0.0,
+      "return_1m": 0.0
     }
   },
-  "sentiment_updated": "2026-12-09T19:19:17.166509+00:00",
-  "fundamentals_updated": "2026-12-09T19:15:07.048463+00:00"
+  "sentiment_updated": "2026-12-10T21:15:15.713391+00:00",
+  "fundamentals_updated": "2026-12-10T21:11:05.579872+00:00"
 }
