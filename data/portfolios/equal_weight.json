@@ -2,7 +2,7 @@
   "strategy": "equal_weight",
   "metadata": {
     "initial_capital": 3000.0,
-    "current_cash": 617.45,
+    "current_cash": 219.32,
     "price_source": "investing.com(20/20)"
   },
   "current_positions": {
@@ -73,6 +73,10 @@
     "GOOGL": {
       "shares": 1,
       "avg_price": 309.4533
+    },
+    "MSFT": {
+      "shares": 1,
+      "avg_price": 398.1258
     }
   },
   "iterations_log": [
@@ -39526,6 +39530,118 @@
         }
       ],
       "reasoning": "AAPL: HOLD (deviation 0.0445 < 0.05)\nMSFT: BUY skipped (1 share @ 393.93EUR > cash 223.06EUR)\nGOOGL: HOLD (deviation 0.0257 < 0.05)\nAMZN: HOLD (deviation 0.0219 < 0.05)\nTSLA: BUY skipped (1 share @ 333.56EUR > cash 223.06EUR)\nJPM: HOLD (deviation 0.0335 < 0.05)\nNVDA: HOLD (deviation 0.0149 < 0.05)\nJNJ: HOLD (deviation 0.0237 < 0.05)\nV: SELL 1 @ 394.39EUR (deviation 0.0718, weight 0.050)\nKO: HOLD (deviation 0.0031 < 0.05)\nULVR.L: HOLD (deviation 0.0124 < 0.05)\nHSBA.L: HOLD (deviation 0.0365 < 0.05)\nBP.L: HOLD (deviation 0.0460 < 0.05)\nGSK.L: HOLD (deviation 0.0064 < 0.05)\nRIO.L: HOLD (deviation 0.0274 < 0.05)\nENI.MI: HOLD (deviation 0.0004 < 0.05)\nISP.MI: HOLD (deviation 0.0211 < 0.05)\nENEL.MI: HOLD (deviation 0.0041 < 0.05)\nLDO.MI: HOLD (deviation 0.0031 < 0.05)\nMONC.MI: HOLD (deviation 0.0270 < 0.05)"
+    },
+    {
+      "timestamp": "2026-12-15T15:01:09.831591+00:00",
+      "session": "pomeriggio",
+      "total_value_eur": 3247.47,
+      "current_cash": 219.32,
+      "positions": {
+        "AAPL": {
+          "shares": 1,
+          "avg_price": 258.7385
+        },
+        "AMZN": {
+          "shares": 1,
+          "avg_price": 205.8215
+        },
+        "JPM": {
+          "shares": 1,
+          "avg_price": 293.7645
+        },
+        "NVDA": {
+          "shares": 1,
+          "avg_price": 175.8684
+        },
+        "JNJ": {
+          "shares": 1,
+          "avg_price": 210.191
+        },
+        "KO": {
+          "shares": 2,
+          "avg_price": 70.6058
+        },
+        "ENI.MI": {
+          "shares": 7,
+          "avg_price": 20.795
+        },
+        "ISP.MI": {
+          "shares": 17,
+          "avg_price": 6.093
+        },
+        "ENEL.MI": {
+          "shares": 15,
+          "avg_price": 9.867
+        },
+        "LDO.MI": {
+          "shares": 3,
+          "avg_price": 48.03
+        },
+        "MONC.MI": {
+          "shares": 2,
+          "avg_price": 51.24
+        },
+        "ULVR.L": {
+          "shares": 2,
+          "avg_price": 53.5801
+        },
+        "HSBA.L": {
+          "shares": 3,
+          "avg_price": 16.9112
+        },
+        "BP.L": {
+          "shares": 2,
+          "avg_price": 5.6259
+        },
+        "GSK.L": {
+          "shares": 6,
+          "avg_price": 22.982
+        },
+        "RIO.L": {
+          "shares": 1,
+          "avg_price": 83.2611
+        },
+        "GOOGL": {
+          "shares": 1,
+          "avg_price": 309.4533
+        },
+        "MSFT": {
+          "shares": 1,
+          "avg_price": 398.1258
+        }
+      },
+      "prices_used": {
+        "AAPL": 332.67,
+        "MSFT": 428.19,
+        "GOOGL": 266.59,
+        "AMZN": 253.28,
+        "TSLA": 362.57,
+        "JPM": 294.09,
+        "NVDA": 123.62,
+        "JNJ": 259.54,
+        "V": 428.69,
+        "KO": 93.43,
+        "ULVR.L": 5098.0,
+        "HSBA.L": 1218.4,
+        "BP.L": 541.3,
+        "GSK.L": 1970.0,
+        "RIO.L": 6121.0,
+        "ENI.MI": 22.93,
+        "ISP.MI": 5.498,
+        "ENEL.MI": 9.919,
+        "LDO.MI": 57.35,
+        "MONC.MI": 37.23
+      },
+      "transactions": [
+        {
+          "action": "BUY",
+          "ticker": "MSFT",
+          "shares": 1,
+          "price_eur": 398.1258,
+          "total_cost_eur": 398.13
+        }
+      ],
+      "reasoning": "AAPL: HOLD (deviation 0.0452 < 0.05)\nMSFT: BUY 1 @ 398.13EUR (deviation 0.0500, weight 0.050)\nGOOGL: HOLD (deviation 0.0263 < 0.05)\nAMZN: HOLD (deviation 0.0225 < 0.05)\nTSLA: BUY skipped (1 share @ 337.11EUR > cash 219.32EUR)\nJPM: HOLD (deviation 0.0342 < 0.05)\nNVDA: HOLD (deviation 0.0146 < 0.05)\nJNJ: HOLD (deviation 0.0243 < 0.05)\nV: BUY skipped (1 share @ 398.59EUR > cash 219.32EUR)\nKO: HOLD (deviation 0.0035 < 0.05)\nULVR.L: HOLD (deviation 0.0133 < 0.05)\nHSBA.L: HOLD (deviation 0.0368 < 0.05)\nBP.L: HOLD (deviation 0.0461 < 0.05)\nGSK.L: HOLD (deviation 0.0074 < 0.05)\nRIO.L: HOLD (deviation 0.0279 < 0.05)\nENI.MI: HOLD (deviation 0.0006 < 0.05)\nISP.MI: HOLD (deviation 0.0212 < 0.05)\nENEL.MI: HOLD (deviation 0.0042 < 0.05)\nLDO.MI: HOLD (deviation 0.0030 < 0.05)\nMONC.MI: HOLD (deviation 0.0271 < 0.05)"
     }
   ]
 }
