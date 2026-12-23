@@ -2,8 +2,8 @@
   "strategy": "momentum",
   "metadata": {
     "initial_capital": 3000.0,
-    "current_cash": 1039.09,
-    "price_source": "investing.com(14/20)"
+    "current_cash": 687.7,
+    "price_source": "investing.com(15/20)"
   },
   "current_positions": {
     "AAPL": {
@@ -18,10 +18,6 @@
       "shares": 4,
       "avg_price": 80.8036
     },
-    "GSK.L": {
-      "shares": 14,
-      "avg_price": 22.5458
-    },
     "AMZN": {
       "shares": 1,
       "avg_price": 231.303
@@ -30,9 +26,17 @@
       "shares": 1,
       "avg_price": 321.0596
     },
-    "ULVR.L": {
-      "shares": 5,
-      "avg_price": 60.0202
+    "MSFT": {
+      "shares": 1,
+      "avg_price": 422.1972
+    },
+    "GOOGL": {
+      "shares": 1,
+      "avg_price": 266.7264
+    },
+    "JPM": {
+      "shares": 1,
+      "avg_price": 282.9
     }
   },
   "iterations_log": [
@@ -29315,6 +29319,101 @@
       },
       "transactions": [],
       "reasoning": "ATTENZIONE: prezzi non disponibili per ['ENEL.MI', 'ENI.MI', 'ISP.MI', 'LDO.MI', 'MONC.MI', 'RIO.L']. Trading sospeso per questi titoli.\nAAPL: HOLD (deviation 0.0057 < 0.05)\nMSFT: HOLD (deviation 0.0000 < 0.05)\nGOOGL: HOLD (deviation 0.0000 < 0.05)\nAMZN: HOLD (deviation 0.0247 < 0.05)\nTSLA: HOLD (deviation 0.0083 < 0.05)\nJPM: HOLD (deviation 0.0000 < 0.05)\nNVDA: HOLD (deviation 0.0000 < 0.05)\nJNJ: HOLD (deviation 0.0000 < 0.05)\nV: HOLD (deviation 0.0211 < 0.05)\nKO: HOLD (deviation 0.0030 < 0.05)\nULVR.L: HOLD (deviation 0.0092 < 0.05)\nHSBA.L: HOLD (deviation 0.0000 < 0.05)\nBP.L: HOLD (deviation 0.0000 < 0.05)\nGSK.L: HOLD (deviation 0.0046 < 0.05)\nRIO.L: SKIP (prezzo non disponibile)\nENI.MI: SKIP (prezzo non disponibile)\nISP.MI: SKIP (prezzo non disponibile)\nENEL.MI: SKIP (prezzo non disponibile)\nLDO.MI: SKIP (prezzo non disponibile)\nMONC.MI: SKIP (prezzo non disponibile)"
+    },
+    {
+      "timestamp": "2026-12-23T13:41:38.083326+00:00",
+      "session": "sera",
+      "total_value_eur": 3332.42,
+      "current_cash": 687.7,
+      "positions": {
+        "AAPL": {
+          "shares": 1,
+          "avg_price": 258.7385
+        },
+        "V": {
+          "shares": 1,
+          "avg_price": 288.7884
+        },
+        "KO": {
+          "shares": 4,
+          "avg_price": 80.8036
+        },
+        "AMZN": {
+          "shares": 1,
+          "avg_price": 231.303
+        },
+        "TSLA": {
+          "shares": 1,
+          "avg_price": 321.0596
+        },
+        "MSFT": {
+          "shares": 1,
+          "avg_price": 422.1972
+        },
+        "GOOGL": {
+          "shares": 1,
+          "avg_price": 266.7264
+        },
+        "JPM": {
+          "shares": 1,
+          "avg_price": 282.9
+        }
+      },
+      "prices_used": {
+        "AAPL": 341.54,
+        "MSFT": 458.91,
+        "GOOGL": 289.92,
+        "AMZN": 272.83,
+        "TSLA": 392.16,
+        "JPM": 307.5,
+        "NVDA": 134.93,
+        "JNJ": 254.42,
+        "V": 438.72,
+        "KO": 93.28,
+        "ULVR.L": 5067.0,
+        "HSBA.L": 1201.0,
+        "BP.L": 566.4,
+        "GSK.L": 1900.0,
+        "RIO.L": 6021.0
+      },
+      "transactions": [
+        {
+          "action": "BUY",
+          "ticker": "MSFT",
+          "shares": 1,
+          "price_eur": 422.1972,
+          "total_cost_eur": 422.2
+        },
+        {
+          "action": "BUY",
+          "ticker": "GOOGL",
+          "shares": 1,
+          "price_eur": 266.7264,
+          "total_cost_eur": 266.73
+        },
+        {
+          "action": "BUY",
+          "ticker": "JPM",
+          "shares": 1,
+          "price_eur": 282.9,
+          "total_cost_eur": 282.9
+        },
+        {
+          "action": "SELL",
+          "ticker": "ULVR.L",
+          "shares": 5,
+          "price_eur": 60.5317,
+          "total_proceeds_eur": 302.66
+        },
+        {
+          "action": "SELL",
+          "ticker": "GSK.L",
+          "shares": 14,
+          "price_eur": 22.6979,
+          "total_proceeds_eur": 317.77
+        }
+      ],
+      "reasoning": "ATTENZIONE: prezzi non disponibili per ['ENEL.MI', 'ENI.MI', 'ISP.MI', 'LDO.MI', 'MONC.MI']. Trading sospeso per questi titoli.\nAAPL: HOLD (deviation 0.0057 < 0.05)\nMSFT: BUY 1 @ 422.20EUR (deviation 0.1000, weight 0.100)\nGOOGL: BUY 1 @ 266.73EUR (deviation 0.1000, weight 0.100)\nAMZN: HOLD (deviation 0.0247 < 0.05)\nTSLA: HOLD (deviation 0.0083 < 0.05)\nJPM: BUY 1 @ 282.90EUR (deviation 0.1000, weight 0.100)\nNVDA: BUY skipped (1 share @ 124.14EUR > cash 67.27EUR)\nJNJ: BUY skipped (1 share @ 234.07EUR > cash 67.27EUR)\nV: HOLD (deviation 0.0211 < 0.05)\nKO: HOLD (deviation 0.0030 < 0.05)\nULVR.L: SELL 5 @ 60.53EUR (deviation 0.0908, weight 0.000)\nHSBA.L: HOLD (deviation 0.0000 < 0.05)\nBP.L: HOLD (deviation 0.0000 < 0.05)\nGSK.L: SELL 14 @ 22.70EUR (deviation 0.0954, weight 0.000)\nRIO.L: HOLD (deviation 0.0000 < 0.05)\nENI.MI: SKIP (prezzo non disponibile)\nISP.MI: SKIP (prezzo non disponibile)\nENEL.MI: SKIP (prezzo non disponibile)\nLDO.MI: SKIP (prezzo non disponibile)\nMONC.MI: SKIP (prezzo non disponibile)"
     }
   ]
 }
